@@ -1,0 +1,4 @@
+reportlab
+matplotlib
+pypdf
+pillow

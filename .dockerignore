@@ -1,0 +1,14 @@
+.git
+data
+kaggle
+out
+stage
+ckpt_stage
+report
+scripts
+jenkins
+config
+README.md
+train.txt
+test.txt
+split.py

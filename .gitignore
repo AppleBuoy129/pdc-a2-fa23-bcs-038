@@ -1,0 +1,12 @@
+model.pt
+metrics.json
+train.txt
+test.txt
+out/
+stage/
+ckpt_stage/
+.venv/
+__pycache__/
+*.pyc
+report/screenshots/*.png
+report/*.pdf

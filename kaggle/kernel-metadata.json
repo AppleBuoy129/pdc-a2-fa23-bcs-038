@@ -1,0 +1,19 @@
+{
+  "id": "jamil129/pdc-a2-fa23-bcs-038-train",
+  "title": "pdc-a2-fa23-bcs-038-train",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "jamil129/pdc-a2-fa23-bcs-038-batch",
+    "jamil129/pdc-a2-fa23-bcs-038-ckpt"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
